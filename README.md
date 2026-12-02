@@ -10,6 +10,3 @@
 
 
 <img width="735" height="405" alt="image" src="https://github.com/user-attachments/assets/dad59701-34da-4e8b-beb5-be18f0c0e2f6" />
-
-
-[Decomytree](leave a message for yuta! #colormytree https://colormytree.me/2026/01M8T6ZFN77WMRXWK29N8Z7KHE)
