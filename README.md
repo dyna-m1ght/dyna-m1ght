@@ -10,7 +10,7 @@
 
 <img src="https://media.discordapp.net/attachments/1521550020023947355/1577846578155229236/IMG_4688.png?ex=6b120ba3&amp;is=6b10ba23&amp;hm=cea305935fcbfac2b25584bf06b47627a9ba65180b963f22d9aff7330db1bc6b&amp;format=webp&amp;quality=lossless&amp;width=1024&amp;height=564" alt="Image"/>
 
-<img src="https://cdn.discordapp.com/attachments/1521550020023947355/1577855824943128726/PicsArt_09-20-12.04.32.jpg?ex=6b12143f&amp;is=6b10c2bf&amp;hm=5bbf5da91a6acbaf3dc5570c3256b4d18e94e662ed7d6143f3fa956c4dd37d6c" alt="Image"/><img width="2280" height="342" alt="image" src="https://github.com/user-attachments/assets/bcfdc07a-99de-431f-b330-871340cdea5b" />
+<img src="https://cdn.discordapp.com/attachments/1521550020023947355/1577855824943128726/PicsArt_09-20-12.04.32.jpg?ex=6b12143f&amp;is=6b10c2bf&amp;hm=5bbf5da91a6acbaf3dc5570c3256b4d18e94e662ed7d6143f3fa956c4dd37d6c" alt="Image"/>
 
 <img src="https://media.discordapp.net/attachments/1521550020023947355/1577851550142046208/98DDB6A2-61EF-4283-9BD2-EBE016ABA37F.gif?ex=6b121044&amp;is=6b10bec4&amp;hm=00c0f3a5eeb1244247ea9da71a6297c8c839a5914fd33bab8b1a3f88c5565774&amp;width=462&amp;height=640" alt="Image"/>
 
