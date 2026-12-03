@@ -6,7 +6,7 @@
 
 
 
-              💥         ୨୧          dabi/yuta           ⸝⸝
+              🤍         ୨୧          dabi/yuta           ⸝⸝
           ⪩              ︶︶            cxh enc 
           offtab w2i l8 resp ︶︶  mostly seen w/ jade and emi ⸝⸝ always iwc
 
