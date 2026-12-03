@@ -1,5 +1,6 @@
 <img src="https://cdn.discordapp.com/attachments/1521550020023947355/1577846863472627783/PNG_image_29.png?ex=6b120be7&amp;is=6b10ba67&amp;hm=27664318ccf50a00aaf8cac69987c3a620be571c24286f806243dcafa8e8cff9" alt="Image"/>
 
+<img src="https://media.discordapp.net/attachments/1521550020023947355/1577845575846469774/IMG_4670.png?ex=6b120ab4&amp;is=6b10b934&amp;hm=14925c5621e097904407517f54a3c24e986b83b1220aaf7a2110c56105060416&amp;format=webp&amp;quality=lossless&amp;width=1024&amp;height=606" alt="Image"/>
 
 
 
