@@ -6,6 +6,10 @@
 
 
 
-              💥         ୨୧          Katsuki           ⸝⸝
+              💥         ୨୧          dabi/yuta           ⸝⸝
           ⪩              ︶︶            cxh enc 
           offtab w2i l8 resp ︶︶  mostly seen w/ jade and emi ⸝⸝ always iwc
+
+<img src="https://media.discordapp.net/attachments/1521550020023947355/1577846578155229236/IMG_4688.png?ex=6b120ba3&amp;is=6b10ba23&amp;hm=cea305935fcbfac2b25584bf06b47627a9ba65180b963f22d9aff7330db1bc6b&amp;format=webp&amp;quality=lossless&amp;width=1024&amp;height=564" alt="Image"/>
+
+<img src="https://media.discordapp.net/attachments/1521550020023947355/1577846878609874984/PNG_image_30.png?ex=6b120bea&amp;is=6b10ba6a&amp;hm=95b4604913ff5b7e4328fd021b2c1f8930f250092da14b99c14b2cecc1fdbacb&amp;format=webp&amp;quality=lossless&amp;width=1536&amp;height=354" alt="Image"/>
