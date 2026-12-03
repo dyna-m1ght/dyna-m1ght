@@ -1,4 +1,5 @@
-<img width="735" height="402" alt="image" src="https://github.com/user-attachments/assets/4224ce5e-3912-4388-879c-854003339e28" />
+<img src="https://cdn.discordapp.com/attachments/1521550020023947355/1577846863472627783/PNG_image_29.png?ex=6b120be7&amp;is=6b10ba67&amp;hm=27664318ccf50a00aaf8cac69987c3a620be571c24286f806243dcafa8e8cff9" alt="Image"/>
+
 
 
 
