@@ -11,3 +11,4 @@ ffti　offtab always　⠀┄⠀꒱}}$
          *always iwc* 
  ⁀ ˙　 ˳
 <img src="https://cdn.discordapp.com/attachments/1521550020023947355/1579223090825797764/Untitled256_20261206133731.png?ex=6b170d9d&amp;is=6b15bc1d&amp;hm=dfe5caa0fe090a230f38dfa65b3cbe36e0f6c61fb1d14f96ec140842118106a0" alt="Image"/>
+[https://media.discordapp.net/attachments/1521550020023947355/1579223066888773762/Untitled256_20261206133845.png?ex=6b170d97&is=6b15bc17&hm=13decb328466a7d0e36dbff1bfbb618a6a08a1ea6fbb998346347ae276fa432c&format=webp&quality=lossless&width=1024&height=606](https://xvmzs.atabook.org/)
