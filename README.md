@@ -3,4 +3,5 @@
 
 $\color{#706586}{\textsf{♡　⠀𓈒⠀　➳　　🪽 　˙ 　
 ffti　offtab always　⠀┄⠀꒱}}$
-                     $\color{#BCA198}{\textsf{ㅤ۪ㅤ　𝆕　　˙　　🤍 　　　 　mostly  w/ oomfs　w2i!　░ ࣪  ׅ❙❘❙}}$
+                        $\color{#BCA198}{\textsf{ㅤ۪ㅤ　𝆕　　˙　　🤍 　　　
+                        mostly  w/ oomfs　w2i!　░ ࣪  ׅ❙❘❙}}$
