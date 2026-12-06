@@ -10,3 +10,4 @@ ffti　offtab always　⠀┄⠀꒱}}$
     ˙        . ꒷ *__draw on sp!__*
          *always iwc* 
  ⁀ ˙　 ˳
+<img src="https://cdn.discordapp.com/attachments/1521550020023947355/1579223090825797764/Untitled256_20261206133731.png?ex=6b170d9d&amp;is=6b15bc1d&amp;hm=dfe5caa0fe090a230f38dfa65b3cbe36e0f6c61fb1d14f96ec140842118106a0" alt="Image"/>
