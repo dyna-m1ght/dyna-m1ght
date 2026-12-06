@@ -3,3 +3,4 @@
 
 $\color{#706586}{\textsf{♡　⠀𓈒⠀　➳　　🪽 　˙ 　
 ffti　offtab always　⠀┄⠀꒱}}$
+                     $\color{#BCA198}{\textsf{ㅤ۪ㅤ　𝆕　　˙　　🤍 　　　<a:zdabieyeroll:1407382698443673794> 　mostly  w/ oomfs　w2i!　░ ࣪  ׅ❙❘❙}}$
