@@ -1,5 +1,9 @@
 <img src="https://media.discordapp.net/attachments/1521550020023947355/1579223005173653646/Untitled259_20261206134707.png?ex=6b170d88&amp;is=6b15bc08&amp;hm=f254b37bfdd9629c72de5a652c58351cf05d4b264d59ed59769d9788c84c3fbe&amp;format=webp&amp;quality=lossless" alt="Image"/>
 <img src="https://media.discordapp.net/attachments/1521550020023947355/1579223103224025169/Untitled256_20261206133554.png?ex=6b170da0&amp;is=6b15bc20&amp;hm=435ed030297c5c28cc5af3f584c8c9ef232aa02664e58d1f388fd02714938faf&amp;format=webp&amp;quality=lossless&amp;width=1024&amp;height=606" alt="Image"/>
 
-$\color{#58A6FF}{\textsf{This uses a custom hex color}}$
+$\color{#706586{\textsf{_ _
+　　　　황　　ׅ  　:wing: 　　♡
+　　　　yuta　　Ი𐑼　　―
+　　　　  ۫  　⠀⊹⠀　𓈒　　⪦
+}}$
 
