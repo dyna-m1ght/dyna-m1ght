@@ -1,5 +1,8 @@
-<img src="https://media.discordapp.net/attachments/1521550020023947355/1579223005173653646/Untitled259_20261206134707.png?ex=6b170d88&amp;is=6b15bc08&amp;hm=f254b37bfdd9629c72de5a652c58351cf05d4b264d59ed59769d9788c84c3fbe&amp;format=webp&amp;quality=lossless" alt="Image"/>
-<img src="https://media.discordapp.net/attachments/1521550020023947355/1579223103224025169/Untitled256_20261206133554.png?ex=6b170da0&amp;is=6b15bc20&amp;hm=435ed030297c5c28cc5af3f584c8c9ef232aa02664e58d1f388fd02714938faf&amp;format=webp&amp;quality=lossless&amp;width=1024&amp;height=606" alt="Image"/>
+<img width="1197" height="400" alt="image" src="https://github.com/user-attachments/assets/2a6bf971-208f-466e-a549-e125c5c7c106" />
+
+
+<img width="640" height="588" alt="image" src="https://github.com/user-attachments/assets/b12a81f7-87dd-4336-a554-ec12c3c66be2" />
+
 
 $\color{#706586}{\textsf{♡　⠀𓈒⠀　➳　　🪽 　˙ 　
 ffti　offtab always　⠀┄⠀꒱}}$
