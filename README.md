@@ -1,7 +1,8 @@
 <img src="https://cdn.discordapp.com/attachments/1521550020023947355/1579222898021896262/Untitled259_20261206134707.png?ex=6b1c536f&amp;is=6b1b01ef&amp;hm=d7c8d245a0fe1f4430f49d7bd92047fbbca12acdc87282794c668711441a1d97" alt="Image"/>
 
 
-<img src="https://media.discordapp.net/attachments/1521550020023947355/1580763408377184306/Untitled278_20261210194909.png?ex=6b1ca825&amp;is=6b1b56a5&amp;hm=352bcf0bdf19ccc9190d961cdef65f7e5373d291181c1fd44f3885c0f3643e1a&amp;format=webp&amp;quality=lossless&amp;width=640&amp;height=588" alt="Image"/>
+<img src="https://media.discordapp.net/attachments/1521550020023947355/1580764727422746635/Untitled278_20261210195414.png?ex=6b1ca960&amp;is=6b1b57e0&amp;hm=59a8c19ea77e352e850d4623bff31695bf9feb121b9578a70169182f93457ae5&amp;format=webp&amp;quality=lossless&amp;width=640&amp;height=588" alt="Image"/>
+
 
 
 $\color{#706586}{\textsf{♡　⠀𓈒⠀　➳　　🪽 　˙ 　
