@@ -1,7 +1,7 @@
-<img width="1197" height="400" alt="image" src="https://github.com/user-attachments/assets/2a6bf971-208f-466e-a549-e125c5c7c106" />
+<img src="https://cdn.discordapp.com/attachments/1521550020023947355/1579222898021896262/Untitled259_20261206134707.png?ex=6b1c536f&amp;is=6b1b01ef&amp;hm=d7c8d245a0fe1f4430f49d7bd92047fbbca12acdc87282794c668711441a1d97" alt="Image"/>
 
 
-<img width="640" height="588" alt="image" src="https://github.com/user-attachments/assets/b12a81f7-87dd-4336-a554-ec12c3c66be2" />
+<img src="https://media.discordapp.net/attachments/1521550020023947355/1580763408377184306/Untitled278_20261210194909.png?ex=6b1ca825&amp;is=6b1b56a5&amp;hm=352bcf0bdf19ccc9190d961cdef65f7e5373d291181c1fd44f3885c0f3643e1a&amp;format=webp&amp;quality=lossless&amp;width=640&amp;height=588" alt="Image"/>
 
 
 $\color{#706586}{\textsf{♡　⠀𓈒⠀　➳　　🪽 　˙ 　
